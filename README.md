@@ -17,9 +17,11 @@
 
 ### Sobre mim
 
-**Desenvolvedor Full Stack focado em SaaS**, produtos digitais e sistemas de gestão. Transformo necessidades de negócio em fluxos, interfaces e aplicações integradas.
+**Desenvolvedor Full Stack e Designer Digital**, com foco em SaaS, sistemas de gestão e produtos web. Atuo na concepção de interfaces, desenvolvimento de aplicações, integração de APIs e modelagem de dados, conectando engenharia de software, UX/UI e visão de produto.
 
-<sub>ADS — Fatec Jales (em andamento) · Técnico em Desenvolvimento de Sistemas — ETEC (concluído)</sub>
+Tenho interesse em arquitetura multi-tenant, segurança de aplicações, automação de processos e infraestrutura serverless. Desenvolvo projetos autorais e utilizo documentação técnica, versionamento e validação como parte do processo de engenharia.
+
+<sub>Análise e Desenvolvimento de Sistemas — Fatec Jales · Técnico em Desenvolvimento de Sistemas — ETEC</sub>
 
 <div align="center">
 
@@ -80,6 +82,20 @@
 
 ## Projetos em destaque
 
+### Pulse — plataforma de comunidades
+
+Base de aplicação web com autenticação SSR, onboarding, perfis, comunidades, permissões por cargo e feeds. Desenvolvida com Next.js, React, TypeScript, Tailwind CSS e Supabase.
+
+[Explorar repositório](https://github.com/CristianoRFB/7amino)
+
+### Portfólio Integrado
+
+Projeto autoral em desenvolvimento para centralizar trajetória, projetos e atividades profissionais em uma experiência digital integrada. As integrações propostas fazem parte da visão do produto.
+
+[Explorar repositório](https://github.com/CristianoRFB/Portifolio-Integrado.)
+
+---
+
 <div align="center">
 
 ### Caravana 77 — SaaS para organizadores
@@ -137,26 +153,29 @@ Gestão de **lan house**, com aplicativo administrativo, cliente, servidor local
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/CristianoRFB/SIGO-FrontEnd"><img src="https://raw.githubusercontent.com/CristianoRFB/SIGO-FrontEnd/main/sigo-frontend/public/cliente.jpg" width="100%" alt="Imagem do módulo de atendimento ao cliente no SIGO" /></a>
+### Desenvolvimento web
 
-### SIGO
+Interfaces responsivas, landing pages e experiências digitais orientadas à usabilidade, performance e acessibilidade.
 
-Gestão de oficinas com **acompanhamento das alterações no veículo pelo cliente** e identificação das oficinas responsáveis.
+<code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>UX/UI</code>
 
-<code>React</code> <code>TypeScript</code> <code>API REST</code>
-
-<a href="https://github.com/CristianoRFB/SIGO-FrontEnd"><img src="https://img.shields.io/badge/FRONTEND-FF003C?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SIGO Frontend" /></a>
-<a href="https://github.com/CristianoRFB/SIGO-BackEnd"><img src="https://img.shields.io/badge/BACKEND-85001F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SIGO Backend" /></a>
+<a href="https://github.com/CristianoRFB?tab=repositories">Explorar repositórios públicos</a>
 
 </td>
 </tr>
 </table>
 
-### Outros produtos e projetos
+### Engenharia de produto & RFB Labs
 
-<a href="https://github.com/CristianoRFB/cosmaker"><img src="https://img.shields.io/badge/Cosmaker-SaaS_de_encomendas-FF003C?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Cosmaker: SaaS para encomendas" /></a>
-<a href="https://github.com/CristianoRFB/Eventos"><img src="https://img.shields.io/badge/Eventos-Solu%C3%A7%C3%B5es_digitais-85001F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Eventos: soluções digitais" /></a>
-<a href="https://github.com/orgs/Fatec-ADS-AMS2025/projects/1"><img src="https://img.shields.io/badge/Civitas-Projeto_integrador-171717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Civitas: projeto integrador" /></a>
+Iniciativas autorais de concepção de produtos, especificação técnica e arquitetura. Os projetos abaixo estão em planejamento ou possuem documentação inicial; não são apresentados como aplicações prontas.
+
+| Projeto | Proposta |
+| :--- | :--- |
+| [RFBTicket](https://github.com/CristianoRFB/RFB-Ticket) | Ingressos e validação de acesso |
+| [RFBSocial](https://github.com/CristianoRFB/RFB-Social) | Comunidades digitais e moderação |
+| [RFBKiosk](https://github.com/CristianoRFB/RFB-Kiosk) | Autoatendimento digital |
+| [RFBStudio](https://github.com/CristianoRFB/RFB-3D-studio) | Configuração e visualização de produtos 3D |
+| [RFBChat](https://github.com/CristianoRFB/RFB-Chat) | Comunicação e colaboração |
 
 ---
 
@@ -197,7 +216,7 @@ Projeto educacional colaborativo.
 
 </div>
 
-**Atuação:** desenvolvedor freelancer desde 2025 · designer gráfico freelancer desde 2022 · estudo de arquitetura SaaS multi-tenant e white-label.
+**Atuação:** desenvolvimento freelancer desde 2025 · design gráfico freelancer desde 2022 · concepção de produtos digitais e estudo de arquiteturas SaaS multi-tenant e white-label.
 
 **Certificações (2026):** Análise de Dados com Power BI · Arquitetura de Software e Performance · Como alavancar sua carreira com Power BI · Tendências e Carreira em Tecnologia da Informação.
 
