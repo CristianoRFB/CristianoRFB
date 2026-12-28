@@ -82,17 +82,21 @@ Tenho interesse em arquitetura multi-tenant, segurança de aplicações, automa�
 
 ## Projetos em destaque
 
+<div align="center">
+
 ### Pulse — plataforma de comunidades
 
 Base de aplicação web com autenticação SSR, onboarding, perfis, comunidades, permissões por cargo e feeds. Desenvolvida com Next.js, React, TypeScript, Tailwind CSS e Supabase.
 
-[Explorar repositório](https://github.com/CristianoRFB/7amino)
+<a href="https://github.com/CristianoRFB/7amino"><img src="https://img.shields.io/badge/EXPLORAR%20PULSE-B3002D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EXPLORAR PULSE" /></a>
 
 ### Portfólio Integrado
 
 Projeto autoral em desenvolvimento para centralizar trajetória, projetos e atividades profissionais em uma experiência digital integrada. As integrações propostas fazem parte da visão do produto.
 
-[Explorar repositório](https://github.com/CristianoRFB/Portifolio-Integrado.)
+<a href="https://github.com/CristianoRFB/Portifolio-Integrado."><img src="https://img.shields.io/badge/VER%20PORTF%C3%93LIO-B3002D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="VER PORTFÓLIO" /></a>
+
+</div>
 
 ---
 
@@ -142,7 +146,7 @@ Projeto autoral em desenvolvimento para centralizar trajetória, projetos e ativ
 
 <a href="https://github.com/CristianoRFB/Lan-House"><img src="https://raw.githubusercontent.com/CristianoRFB/CristianoRFB/main/assets/adrenalina-admin.png" width="100%" alt="Prévia ilustrativa das telas do Adrenalina Admin" /></a>
 
-### Adrenalina
+<h3>Adrenalina</h3>
 
 Gestão de **lan house**, com aplicativo administrativo, cliente, servidor local e persistência de dados.
 
@@ -153,13 +157,13 @@ Gestão de **lan house**, com aplicativo administrativo, cliente, servidor local
 </td>
 <td width="50%" valign="top">
 
-### Desenvolvimento web
+<h3>Desenvolvimento web</h3>
 
 Interfaces responsivas, landing pages e experiências digitais orientadas à usabilidade, performance e acessibilidade.
 
 <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>UX/UI</code>
 
-<a href="https://github.com/CristianoRFB?tab=repositories">Explorar repositórios públicos</a>
+<a href="https://github.com/CristianoRFB?tab=repositories"><img src="https://img.shields.io/badge/EXPLORAR%20PROJETOS-B3002D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EXPLORAR PROJETOS" /></a>
 
 </td>
 </tr>
@@ -185,7 +189,7 @@ Iniciativas autorais de concepção de produtos, especificação técnica e arqu
 <tr>
 <td width="50%" align="center" valign="top">
 
-### Mihon
+<h3>Mihon</h3>
 
 Leitura guiada por balões em um fork do leitor Android.
 
@@ -194,7 +198,7 @@ Leitura guiada por balões em um fork do leitor Android.
 </td>
 <td width="50%" align="center" valign="top">
 
-### Learnmath
+<h3>Learnmath</h3>
 
 Projeto educacional colaborativo.
 
