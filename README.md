@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/CristianoRFB/CristianoRFB/main/assets/profile-header.svg" alt="Cristiano Ronaldo Ferreira Bueno — SaaS, Full Stack e Produtos Digitais" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=235&amp;color=0:050505,35:1A0000,65:7A001C,100:FF003C&amp;text=Cristiano%20Ronaldo%20Ferreira%20Bueno&amp;fontSize=38&amp;fontColor=FFFFFF&amp;fontAlignY=39&amp;desc=SaaS%20%7C%20Full%20Stack%20%7C%20Produtos%20Digitais&amp;descSize=20&amp;descAlignY=59&amp;animation=fadeIn" alt="Cristiano Ronaldo Ferreira Bueno — SaaS, Full Stack e Produtos Digitais" />
 
-<img src="https://raw.githubusercontent.com/CristianoRFB/CristianoRFB/main/assets/profile-focus.svg" alt="SaaS, sistemas de gestão e desenvolvimento full stack" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=950&amp;color=FF1744&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Especialista+em+SaaS+e+sistemas+de+gest%C3%A3o;React+%7C+TypeScript+%7C+Node.js+%7C+.NET;Da+ideia+ao+produto%3A+UX%2FUI%2C+API+e+opera%C3%A7%C3%A3o" alt="SaaS, sistemas de gestão e desenvolvimento full stack" />
 
 <br/>
 
@@ -25,7 +25,7 @@ Tenho interesse em arquitetura multi-tenant, segurança de aplicações, automa�
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CristianoRFB/CristianoRFB/main/assets/profile-stack.svg" alt="Tecnologias e ferramentas: TypeScript, React, Next.js, Node.js, .NET, C#, Python, PostgreSQL, MongoDB, Firebase, Docker, Git, GitHub e Figma" />
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,dotnet,cs,python,postgres,mongodb,firebase,docker,git,github,figma&amp;theme=dark" alt="Tecnologias e ferramentas: TypeScript, React, Next.js, Node.js, .NET, C#, Python, PostgreSQL, MongoDB, Firebase, Docker, Git, GitHub e Figma" />
 
 </div>
 
@@ -233,6 +233,6 @@ Projeto educacional colaborativo.
 <a href="https://github.com/CristianoRFB"><img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 <a href="https://github.com/CristianoRFB/CristianoRFB/raw/refs/heads/main/assets/Curriculo_Cristiano_Ronaldo_Ferreira_Bueno.pdf"><img src="https://img.shields.io/badge/BAIXAR_CURR%C3%8DCULO-PDF-FF003C?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white" alt="Baixar currículo de Cristiano em PDF" /></a>
 
-<img width="100%" src="https://raw.githubusercontent.com/CristianoRFB/CristianoRFB/main/assets/profile-footer.svg" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;section=footer&amp;height=115&amp;color=0:050505,35:1A0000,65:7A001C,100:FF003C" alt="" />
 
 </div>
