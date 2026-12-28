@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,dotnet,cs,python,postgres,mongodb,firebase,docker,git,github,figma&amp;theme=dark" alt="Tecnologias e ferramentas: TypeScript, React, Next.js, Node.js, .NET, C#, Python, PostgreSQL, MongoDB, Firebase, Docker, Git, GitHub e Figma" />
+<img src="https://raw.githubusercontent.com/CristianoRFB/CristianoRFB/main/assets/profile-stack.svg" alt="Tecnologias e ferramentas: TypeScript, React, Next.js, Node.js, .NET, C#, Python, PostgreSQL, MongoDB, Firebase, Docker, Git, GitHub e Figma" />
 
 </div>
 
